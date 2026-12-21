@@ -1,0 +1,67 @@
+@startuml
+title LIR — создание инструкции, анализ и вывод
+
+participant "lir_demo" as Demo
+participant "x86::mov / x86::add" as API
+participant "Instruction<X86_64>" as Inst
+participant "X86_64::metadata" as Metadata
+participant "InstructionArena<X86_64>" as Arena
+participant "InstructionNode<X86_64>" as Node
+participant "InstructionList<X86_64>" as List
+participant LivenessAnalysis as Analysis
+participant "writeAssembly<X86_64>" as Printer
+participant "std::cout" as Output
+
+loop Для каждой инструкции примера
+  Demo -> API : фабрика принимает фактические операнды
+  API -> Inst : создать из opcode и операндов
+  Inst -> Metadata : выбрать запись по opcode
+  Metadata --> Inst : описание допустимых операндов
+  API --> Demo : Instruction по значению
+end
+
+loop Для каждой созданной инструкции
+  Demo -> Arena : create(move(instruction))
+  Arena -> Arena : pool_.malloc()
+  Arena -> Node : construct_at(slot, move(instruction))
+  Node --> Arena : созданный узел
+  Arena --> Demo : InstructionNode&
+  Demo -> List : push_back(node)
+  note right of List : Список связывает узел.\nАрена сохраняет владение.
+end
+
+Demo -> List : cbegin(), cend()
+List --> Demo : итераторы
+Demo -> Analysis : run(first, last, liveExit)
+loop Пока first != last
+  Analysis -> Analysis : entry = *--last
+  Analysis -> Node : entry.instruction()
+  Node --> Analysis : const Instruction&
+  Analysis -> Analysis : LiveOut = liveExit или LiveIn следующей инструкции
+  Analysis -> Inst : defs()
+  Inst -> Metadata : роли операндов и implicitDefs
+  Inst --> Analysis : Def
+  Analysis -> Analysis : скопировать LiveOut в LiveIn и удалить Def
+  Analysis -> Inst : uses()
+  Inst -> Metadata : роли явных операндов
+  Inst --> Analysis : Use
+  Analysis -> Analysis : добавить Use и сохранить LiveIn / LiveOut
+end
+Analysis -> Analysis : reverse(result)
+Analysis --> Demo : результат в исходном порядке
+
+loop Прямой обход последовательности
+  Demo -> Node : instruction()
+  Demo -> Printer : writeAssembly(std::cout, instruction)
+  Printer -> Output : мнемоника и операнды
+end
+Demo -> Output : liveExit и заголовки таблицы
+loop Прямой обход списка и результата анализа
+  Demo -> Node : instruction()
+  Demo -> Printer : writeAssembly(ostringstream, instruction)
+  Printer --> Demo : ассемблерный текст через поток
+  Demo -> Inst : uses(), defs()
+  Inst --> Demo : Use, Def
+  Demo -> Output : инструкция, Use, Def, LiveIn, LiveOut
+end
+@enduml

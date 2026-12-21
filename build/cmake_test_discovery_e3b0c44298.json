@@ -1,0 +1,177 @@
+{
+  "tests": 26,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "LirDeathTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "RejectsInvalidInstructionOperands",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 174
+        },
+        {
+          "name": "RejectsInvalidRegisterAccess",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 179
+        },
+        {
+          "name": "RejectsForeignRegisterInClass",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 183
+        },
+        {
+          "name": "RejectsForeignRegisterClassInInstruction",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 189
+        },
+        {
+          "name": "RejectsImmediateAccessorOnRegister",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 195
+        },
+        {
+          "name": "RejectsRegisterAccessorOnImmediate",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 199
+        }
+      ]
+    },
+    {
+      "name": "Lir",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "RegistersAndOperands",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 55
+        },
+        {
+          "name": "InstructionMetadata",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 140
+        },
+        {
+          "name": "ValueSemantics",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 203
+        }
+      ]
+    },
+    {
+      "name": "Forms\/InstructionForms",
+      "tests": 10,
+      "testsuite": [
+        {
+          "name": "BuildsExpectedInstruction\/X86Add",
+          "value_param": "72-byte object <4B-0A F4-04 01-00 00-00 00-C0 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 00-C0 F4-04 01-00 00-00 E0-87 73-05 01-00 00-00 10-88 73-05 01-00 00-00 10-88 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/AArch64Add",
+          "value_param": "72-byte object <52-0A F4-04 01-00 00-00 28-C0 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 F0-87 73-05 01-00 00-00 F0-87 73-05 01-00 00-00 28-C0 F4-04 01-00 00-00 50-88 73-05 01-00 00-00 98-88 73-05 01-00 00-00 98-88 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/RiscvAdd",
+          "value_param": "72-byte object <5D-0A F4-04 01-00 00-00 50-C0 F4-04 01-00 00-00 50-88 73-05 01-00 00-00 80-88 73-05 01-00 00-00 80-88 73-05 01-00 00-00 50-C0 F4-04 01-00 00-00 00-8F 73-05 01-00 00-00 48-8F 73-05 01-00 00-00 48-8F 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/X86Copy",
+          "value_param": "72-byte object <66-0A F4-04 01-00 00-00 78-C0 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 78-C0 F4-04 01-00 00-00 D0-91 73-05 01-00 00-00 00-92 73-05 01-00 00-00 00-92 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/AArch64Copy",
+          "value_param": "72-byte object <6E-0A F4-04 01-00 00-00 A0-C0 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 A0-C0 F4-04 01-00 00-00 D0-91 73-05 01-00 00-00 00-92 73-05 01-00 00-00 00-92 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/RiscvCopy",
+          "value_param": "72-byte object <7A-0A F4-04 01-00 00-00 C8-C0 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 C8-C0 F4-04 01-00 00-00 D0-91 73-05 01-00 00-00 00-92 73-05 01-00 00-00 00-92 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/X86Load",
+          "value_param": "72-byte object <84-0A F4-04 01-00 00-00 F0-C0 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 F0-C0 F4-04 01-00 00-00 00-80 C2-28 7A-00 00-00 30-80 C2-28 7A-00 00-00 30-80 C2-28 7A-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/AArch64Load",
+          "value_param": "72-byte object <8C-0A F4-04 01-00 00-00 18-C1 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 18-C1 F4-04 01-00 00-00 00-80 C2-28 7A-00 00-00 30-80 C2-28 7A-00 00-00 30-80 C2-28 7A-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/RiscvLoad",
+          "value_param": "72-byte object <98-0A F4-04 01-00 00-00 40-C1 F4-04 01-00 00-00 C0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 E0-87 73-05 01-00 00-00 40-C1 F4-04 01-00 00-00 00-80 C2-28 7A-00 00-00 30-80 C2-28 7A-00 00-00 30-80 C2-28 7A-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "BuildsExpectedInstruction\/NoOperands",
+          "value_param": "72-byte object <A2-0A F4-04 01-00 00-00 68-C1 F4-04 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 68-C1 F4-04 01-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "name": "Operands\/InvalidInputs",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "RejectsOperands\/TooFew",
+          "value_param": "40-byte object <D8-0A F4-04 01-00 00-00 00-C0 F4-04 01-00 00-00 90-88 73-05 01-00 00-00 A0-88 73-05 01-00 00-00 A0-88 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        },
+        {
+          "name": "RejectsOperands\/TooMany",
+          "value_param": "40-byte object <DF-0A F4-04 01-00 00-00 00-C0 F4-04 01-00 00-00 70-9F 73-05 01-00 00-00 A0-9F 73-05 01-00 00-00 A0-9F 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        },
+        {
+          "name": "RejectsOperands\/ExpectedRegister",
+          "value_param": "40-byte object <E7-0A F4-04 01-00 00-00 00-C0 F4-04 01-00 00-00 A0-C0 C2-28 7A-00 00-00 C0-C0 C2-28 7A-00 00-00 C0-C0 C2-28 7A-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        },
+        {
+          "name": "RejectsOperands\/ExpectedImmediate",
+          "value_param": "40-byte object <F8-0A F4-04 01-00 00-00 F0-C0 F4-04 01-00 00-00 A0-C0 C2-28 7A-00 00-00 C0-C0 C2-28 7A-00 00-00 C0-C0 C2-28 7A-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        },
+        {
+          "name": "RejectsOperands\/WrongRegisterClass",
+          "value_param": "40-byte object <0A-0B F4-04 01-00 00-00 90-C1 F4-04 01-00 00-00 B0-87 73-05 01-00 00-00 C0-87 73-05 01-00 00-00 C0-87 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        },
+        {
+          "name": "RejectsOperands\/ForeignRegister",
+          "value_param": "40-byte object <1D-0B F4-04 01-00 00-00 00-C0 F4-04 01-00 00-00 A0-C0 C2-28 7A-00 00-00 C0-C0 C2-28 7A-00 00-00 C0-C0 C2-28 7A-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        },
+        {
+          "name": "RejectsOperands\/UnexpectedOperand",
+          "value_param": "40-byte object <2D-0B F4-04 01-00 00-00 68-C1 F4-04 01-00 00-00 B0-87 73-05 01-00 00-00 C0-87 73-05 01-00 00-00 C0-87 73-05 01-00 00-00>",
+          "file": "\/Users\/pr1usf0x\/Desktop\/vladimiro_exam\/tests\/lir_test.cpp",
+          "line": 154
+        }
+      ]
+    }
+  ]
+}

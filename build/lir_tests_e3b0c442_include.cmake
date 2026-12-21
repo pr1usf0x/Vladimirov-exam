@@ -1,0 +1,5 @@
+if(EXISTS "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests_e3b0c442_tests.cmake")
+  include("/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests_e3b0c442_tests.cmake")
+else()
+  add_test(lir_tests_NOT_BUILT lir_tests_NOT_BUILT)
+endif()

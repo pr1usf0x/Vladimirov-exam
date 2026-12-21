@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/lir_tests.dir/tests/lir_test.cpp.o -o lir_tests  /opt/homebrew/lib/libgtest_main.a /opt/homebrew/lib/libgtest.a

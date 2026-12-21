@@ -1,0 +1,705 @@
+Start testing: Dec 14 10:38 MSK
+----------------------------------------------------------
+1/26 Testing: LirDeathTest.RejectsInvalidInstructionOperands
+1/26 Test: LirDeathTest.RejectsInvalidInstructionOperands
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=LirDeathTest.RejectsInvalidInstructionOperands" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"LirDeathTest.RejectsInvalidInstructionOperands" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = LirDeathTest.RejectsInvalidInstructionOperands
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LirDeathTest
+[ RUN      ] LirDeathTest.RejectsInvalidInstructionOperands
+[       OK ] LirDeathTest.RejectsInvalidInstructionOperands (18 ms)
+[----------] 1 test from LirDeathTest (18 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (18 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LirDeathTest.RejectsInvalidInstructionOperands" end time: Dec 14 10:38 MSK
+"LirDeathTest.RejectsInvalidInstructionOperands" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/26 Testing: LirDeathTest.RejectsInvalidRegisterAccess
+2/26 Test: LirDeathTest.RejectsInvalidRegisterAccess
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=LirDeathTest.RejectsInvalidRegisterAccess" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"LirDeathTest.RejectsInvalidRegisterAccess" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = LirDeathTest.RejectsInvalidRegisterAccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LirDeathTest
+[ RUN      ] LirDeathTest.RejectsInvalidRegisterAccess
+[       OK ] LirDeathTest.RejectsInvalidRegisterAccess (15 ms)
+[----------] 1 test from LirDeathTest (15 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (15 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LirDeathTest.RejectsInvalidRegisterAccess" end time: Dec 14 10:38 MSK
+"LirDeathTest.RejectsInvalidRegisterAccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/26 Testing: LirDeathTest.RejectsForeignRegisterInClass
+3/26 Test: LirDeathTest.RejectsForeignRegisterInClass
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=LirDeathTest.RejectsForeignRegisterInClass" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"LirDeathTest.RejectsForeignRegisterInClass" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = LirDeathTest.RejectsForeignRegisterInClass
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LirDeathTest
+[ RUN      ] LirDeathTest.RejectsForeignRegisterInClass
+[       OK ] LirDeathTest.RejectsForeignRegisterInClass (14 ms)
+[----------] 1 test from LirDeathTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (14 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LirDeathTest.RejectsForeignRegisterInClass" end time: Dec 14 10:38 MSK
+"LirDeathTest.RejectsForeignRegisterInClass" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/26 Testing: LirDeathTest.RejectsForeignRegisterClassInInstruction
+4/26 Test: LirDeathTest.RejectsForeignRegisterClassInInstruction
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=LirDeathTest.RejectsForeignRegisterClassInInstruction" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"LirDeathTest.RejectsForeignRegisterClassInInstruction" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = LirDeathTest.RejectsForeignRegisterClassInInstruction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LirDeathTest
+[ RUN      ] LirDeathTest.RejectsForeignRegisterClassInInstruction
+[       OK ] LirDeathTest.RejectsForeignRegisterClassInInstruction (14 ms)
+[----------] 1 test from LirDeathTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (14 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LirDeathTest.RejectsForeignRegisterClassInInstruction" end time: Dec 14 10:38 MSK
+"LirDeathTest.RejectsForeignRegisterClassInInstruction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/26 Testing: LirDeathTest.RejectsImmediateAccessorOnRegister
+5/26 Test: LirDeathTest.RejectsImmediateAccessorOnRegister
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=LirDeathTest.RejectsImmediateAccessorOnRegister" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"LirDeathTest.RejectsImmediateAccessorOnRegister" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = LirDeathTest.RejectsImmediateAccessorOnRegister
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LirDeathTest
+[ RUN      ] LirDeathTest.RejectsImmediateAccessorOnRegister
+[       OK ] LirDeathTest.RejectsImmediateAccessorOnRegister (13 ms)
+[----------] 1 test from LirDeathTest (13 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (13 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LirDeathTest.RejectsImmediateAccessorOnRegister" end time: Dec 14 10:38 MSK
+"LirDeathTest.RejectsImmediateAccessorOnRegister" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/26 Testing: LirDeathTest.RejectsRegisterAccessorOnImmediate
+6/26 Test: LirDeathTest.RejectsRegisterAccessorOnImmediate
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=LirDeathTest.RejectsRegisterAccessorOnImmediate" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"LirDeathTest.RejectsRegisterAccessorOnImmediate" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = LirDeathTest.RejectsRegisterAccessorOnImmediate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LirDeathTest
+[ RUN      ] LirDeathTest.RejectsRegisterAccessorOnImmediate
+[       OK ] LirDeathTest.RejectsRegisterAccessorOnImmediate (14 ms)
+[----------] 1 test from LirDeathTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (14 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LirDeathTest.RejectsRegisterAccessorOnImmediate" end time: Dec 14 10:38 MSK
+"LirDeathTest.RejectsRegisterAccessorOnImmediate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/26 Testing: Lir.RegistersAndOperands
+7/26 Test: Lir.RegistersAndOperands
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Lir.RegistersAndOperands" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Lir.RegistersAndOperands" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Lir.RegistersAndOperands
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lir
+[ RUN      ] Lir.RegistersAndOperands
+[       OK ] Lir.RegistersAndOperands (0 ms)
+[----------] 1 test from Lir (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lir.RegistersAndOperands" end time: Dec 14 10:38 MSK
+"Lir.RegistersAndOperands" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/26 Testing: Lir.InstructionMetadata
+8/26 Test: Lir.InstructionMetadata
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Lir.InstructionMetadata" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Lir.InstructionMetadata" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Lir.InstructionMetadata
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lir
+[ RUN      ] Lir.InstructionMetadata
+[       OK ] Lir.InstructionMetadata (0 ms)
+[----------] 1 test from Lir (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lir.InstructionMetadata" end time: Dec 14 10:38 MSK
+"Lir.InstructionMetadata" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/26 Testing: Lir.ValueSemantics
+9/26 Test: Lir.ValueSemantics
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Lir.ValueSemantics" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Lir.ValueSemantics" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Lir.ValueSemantics
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lir
+[ RUN      ] Lir.ValueSemantics
+[       OK ] Lir.ValueSemantics (0 ms)
+[----------] 1 test from Lir (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lir.ValueSemantics" end time: Dec 14 10:38 MSK
+"Lir.ValueSemantics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/X86Add
+10/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/X86Add
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/X86Add" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Add" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/X86Add
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/X86Add
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/X86Add (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Add" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Add" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add
+11/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Add" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd
+12/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvAdd" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/X86Copy
+13/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/X86Copy
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/X86Copy" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Copy" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/X86Copy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/X86Copy
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/X86Copy (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Copy" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Copy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy
+14/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Copy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy
+15/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvCopy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/X86Load
+16/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/X86Load
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/X86Load" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Load" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/X86Load
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/X86Load
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/X86Load (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Load" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/X86Load" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load
+17/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/AArch64Load" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad
+18/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/RiscvLoad" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/26 Testing: Forms/InstructionForms.BuildsExpectedInstruction/NoOperands
+19/26 Test: Forms/InstructionForms.BuildsExpectedInstruction/NoOperands
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Forms/InstructionForms.BuildsExpectedInstruction/NoOperands" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Forms/InstructionForms.BuildsExpectedInstruction/NoOperands" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Forms/InstructionForms.BuildsExpectedInstruction/NoOperands
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forms/InstructionForms
+[ RUN      ] Forms/InstructionForms.BuildsExpectedInstruction/NoOperands
+[       OK ] Forms/InstructionForms.BuildsExpectedInstruction/NoOperands (0 ms)
+[----------] 1 test from Forms/InstructionForms (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Forms/InstructionForms.BuildsExpectedInstruction/NoOperands" end time: Dec 14 10:38 MSK
+"Forms/InstructionForms.BuildsExpectedInstruction/NoOperands" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/26 Testing: Operands/InvalidInputs.RejectsOperands/TooFew
+20/26 Test: Operands/InvalidInputs.RejectsOperands/TooFew
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/TooFew" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/TooFew" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/TooFew
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/TooFew
+[       OK ] Operands/InvalidInputs.RejectsOperands/TooFew (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/TooFew" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/TooFew" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/26 Testing: Operands/InvalidInputs.RejectsOperands/TooMany
+21/26 Test: Operands/InvalidInputs.RejectsOperands/TooMany
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/TooMany" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/TooMany" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/TooMany
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/TooMany
+[       OK ] Operands/InvalidInputs.RejectsOperands/TooMany (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/TooMany" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/TooMany" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/26 Testing: Operands/InvalidInputs.RejectsOperands/ExpectedRegister
+22/26 Test: Operands/InvalidInputs.RejectsOperands/ExpectedRegister
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/ExpectedRegister" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/ExpectedRegister" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/ExpectedRegister
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/ExpectedRegister
+[       OK ] Operands/InvalidInputs.RejectsOperands/ExpectedRegister (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/ExpectedRegister" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/ExpectedRegister" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/26 Testing: Operands/InvalidInputs.RejectsOperands/ExpectedImmediate
+23/26 Test: Operands/InvalidInputs.RejectsOperands/ExpectedImmediate
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/ExpectedImmediate" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/ExpectedImmediate" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/ExpectedImmediate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/ExpectedImmediate
+[       OK ] Operands/InvalidInputs.RejectsOperands/ExpectedImmediate (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/ExpectedImmediate" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/ExpectedImmediate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/26 Testing: Operands/InvalidInputs.RejectsOperands/WrongRegisterClass
+24/26 Test: Operands/InvalidInputs.RejectsOperands/WrongRegisterClass
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/WrongRegisterClass" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/WrongRegisterClass" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/WrongRegisterClass
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/WrongRegisterClass
+[       OK ] Operands/InvalidInputs.RejectsOperands/WrongRegisterClass (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/WrongRegisterClass" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/WrongRegisterClass" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/26 Testing: Operands/InvalidInputs.RejectsOperands/ForeignRegister
+25/26 Test: Operands/InvalidInputs.RejectsOperands/ForeignRegister
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/ForeignRegister" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/ForeignRegister" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/ForeignRegister
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/ForeignRegister
+[       OK ] Operands/InvalidInputs.RejectsOperands/ForeignRegister (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/ForeignRegister" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/ForeignRegister" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/26 Testing: Operands/InvalidInputs.RejectsOperands/UnexpectedOperand
+26/26 Test: Operands/InvalidInputs.RejectsOperands/UnexpectedOperand
+Command: "/Users/pr1usf0x/Desktop/vladimiro_exam/build/lir_tests" "--gtest_filter=Operands/InvalidInputs.RejectsOperands/UnexpectedOperand" "--gtest_also_run_disabled_tests"
+Directory: /Users/pr1usf0x/Desktop/vladimiro_exam/build
+"Operands/InvalidInputs.RejectsOperands/UnexpectedOperand" start time: Dec 14 10:38 MSK
+Output:
+----------------------------------------------------------
+Running main() from googletest/src/gtest_main.cc
+Note: Google Test filter = Operands/InvalidInputs.RejectsOperands/UnexpectedOperand
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operands/InvalidInputs
+[ RUN      ] Operands/InvalidInputs.RejectsOperands/UnexpectedOperand
+[       OK ] Operands/InvalidInputs.RejectsOperands/UnexpectedOperand (0 ms)
+[----------] 1 test from Operands/InvalidInputs (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Operands/InvalidInputs.RejectsOperands/UnexpectedOperand" end time: Dec 14 10:38 MSK
+"Operands/InvalidInputs.RejectsOperands/UnexpectedOperand" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 14 10:38 MSK

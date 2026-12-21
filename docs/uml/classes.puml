@@ -1,0 +1,135 @@
+@startuml
+title LIR — типы и владение
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Ядро LIR" {
+  class Register {
+    - architecture_ : ArchitectureId
+    - id_ : RegisterId
+  }
+  class RegisterDesc {
+    - name_ : string_view
+    - bits_ : uint32_t
+  }
+  class RegisterClass {
+    - architecture_ : ArchitectureId
+    - name_ : string_view
+    - members_ : span<const Register>
+    + contains(reg) : bool
+  }
+  class Operand {
+    - value_ : variant<Register, Immediate>
+    + kind() : Kind
+    + getRegister() : Register
+    + getImmediate() : Immediate
+  }
+  class OperandDesc {
+    - registerClass_ : const RegisterClass*
+    - access_ : Access
+    + {static} reg(class, access) : OperandDesc
+    + {static} imm() : OperandDesc
+    + reads() : bool
+    + writes() : bool
+    + accepts(operand) : bool
+  }
+  class OpcodeMetadata {
+    - mnemonic_ : string_view
+    - operands_ : span<const OperandDesc>
+    - implicitDefs_ : span<const Register>
+    + accepts(operands) : bool
+  }
+  class "Instruction<ISA>" as Instruction {
+    - opcode_ : ISA::Opcode
+    - operands_ : vector<Operand>
+    + Instruction(opcode, operands)
+    + metadata() : const OpcodeMetadata&
+    + operands() : span<const Operand>
+    + uses() : std::set<Register, RegisterLess>
+    + defs() : std::set<Register, RegisterLess>
+  }
+  class RegisterLess <<компаратор>>
+  class "std::set<Register, RegisterLess>" as Sets <<контейнер>>
+}
+class "X86_64 / AArch64 / RISCV64" as ISA <<генерируемые теги ISA>> {
+  + {static} id : ArchitectureId
+  + {static} metadata : array<OpcodeMetadata, N>
+  + {static} registerDescriptors : const array<RegisterDesc, M>&
+  + {static} immediatePrefix : string_view
+}
+
+package "Хранение инструкций" {
+  class "boost::intrusive::list_base_hook<>" as Hook <<safe_link>>
+  class "InstructionNode<ISA>" as Node {
+    - instruction_ : Instruction<ISA>
+    + instruction() : const Instruction<ISA>&
+  }
+  class "InstructionArena<ISA>" as Arena {
+    - pool_ : boost::object_pool<InstructionNode<ISA>>
+    + create(instruction) : InstructionNode<ISA>&
+  }
+  class "boost::object_pool<InstructionNode<ISA>>" as Pool
+  class "InstructionList<ISA>" as List <<псевдоним Boost.Intrusive>> {
+    + push_back(node)
+    + erase(iterator)
+    + splice(position, other, element)
+    + cbegin(), cend()
+  }
+}
+
+package "Анализ и вывод" {
+  class LivenessAnalysis {
+    + run(first, last, liveExit) : Result
+  }
+  class "LivenessAnalysis::Result" as Result <<псевдоним>>
+  class LivenessInfo {
+    + liveIn : std::set<Register, RegisterLess>
+    + liveOut : std::set<Register, RegisterLess>
+  }
+  class "assembly_printer.hpp" as Printer <<свободные функции>> {
+    + writeAssembly<ISA>(out, instruction) : ostream&
+    + registerName<ISA>(reg) : string_view
+  }
+}
+
+RegisterClass --> "1..*" Register : заимствует members
+Operand *-- "0..1" Register : регистровая альтернатива
+OperandDesc --> "0..1" RegisterClass : заимствует класс
+OpcodeMetadata --> "0..*" OperandDesc : заимствует явные операнды
+OpcodeMetadata --> "0..*" Register : заимствует implicitDefs
+ISA *-- "0..*" OpcodeMetadata : статическая таблица
+ISA --> "0..*" RegisterDesc : ссылка на статический массив
+Instruction ..> ISA : параметр шаблона
+Instruction ..> OpcodeMetadata : поиск по opcode
+Instruction *-- "0..*" Operand : хранит значения
+Instruction ..> Sets : возвращает Use / Def
+Sets *-- "0..*" Register : хранит значения
+Sets ..> RegisterLess : задаёт порядок
+RegisterLess ..> Register : сравнивает пару ID
+
+Hook <|-- Node
+Node "1" *-- "1" Instruction : хранит значение
+Arena "1" *-- "1" Pool : поле pool_
+Pool "1" *-- "0..*" Node : выделяет и уничтожает
+List "0..1" o-- "0..*" Node : связывает без владения
+
+LivenessAnalysis ..> Node : читает через итератор списка
+LivenessAnalysis ..> Instruction : запрашивает Use / Def
+LivenessAnalysis ..> Result : возвращает
+Result *-- "0..*" LivenessInfo : vector, запись на инструкцию
+LivenessInfo "1" *-- "2" Sets : liveIn / liveOut
+Printer ..> Instruction : читает мнемонику и операнды
+Printer ..> ISA : получает имена и префикс
+
+note bottom of List
+  Перед уничтожением арены все её узлы отсоединены.
+  Удаление из списка сохраняет жизнь узла.
+end note
+note bottom of OpcodeMetadata
+  Фактический тип вместо InstructionDesc.
+  Строки и span заимствуют память статических данных ISA.
+end note
+note bottom of Sets
+  Отдельного типа RegisterSet в проекте нет.
+end note
+@enduml

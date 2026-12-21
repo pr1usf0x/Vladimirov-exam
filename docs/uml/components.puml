@@ -1,0 +1,49 @@
+@startuml
+title LIR — сборка и исполнение
+left to right direction
+skinparam componentStyle rectangle
+
+package "Время сборки" {
+  component "CMake\nlir_targets → lir_isa → lir_demo" as CMake
+  artifact "Описания ISA\ntargets/*.rb" as Sources
+  component "Ruby DSL\nisa_dsl.rb" as DSL
+  component "Генератор C++\ntools/generate_isa.rb" as Generator
+  artifact "Сгенерированные заголовки\nlir/targets.hpp, lir/targets/*.hpp" as Headers
+
+  Sources ..> DSL : объявляют регистры и инструкции
+  CMake ..> Generator : запускает Ruby
+  Generator ..> Sources : загружает описания
+  Generator ..> DSL : использует модель ISA
+  Generator ..> Headers : записывает
+  CMake ..> Headers : подключает к C++ targets
+}
+
+package "Время исполнения" {
+  component "Сгенерированные фабрики и данные ISA\nтеги, opcode, регистры и метаданные" as ISA
+  component "Ядро LIR\nlir.hpp" as Core
+  component "Хранение инструкций\ninstruction_storage.hpp" as Storage
+  component "Анализ живости\nliveness_analysis.hpp" as Liveness
+  component "Вывод ассемблера\nassembly_printer.hpp" as Printer
+  component "Демо\nexamples/demo.cpp" as Demo
+  component "Boost.Intrusive и Boost.Pool" as Boost
+
+  ISA ..> Core : фабрики создают Instruction<ISA>
+  Core ..> ISA : Instruction<ISA> читает таблицу тега
+  Storage ..> Core : узел хранит инструкцию
+  Storage ..> Boost : список и пул
+  Liveness ..> Core : вызывает Use / Def
+  Printer ..> Core : читает операнды и мнемонику
+  Printer ..> ISA : имена регистров и immediatePrefix
+  Demo ..> ISA : вызывает фабрики
+  Demo ..> Storage : наполняет список
+  Demo ..> Liveness : передаёт итераторы и liveExit
+  Demo ..> Printer : печатает инструкции
+}
+
+Headers ..> ISA : C++ код компилируется в программу
+
+note bottom of Liveness
+  run() принимает двунаправленные итераторы.
+  Тип контейнера не входит в интерфейс.
+end note
+@enduml
